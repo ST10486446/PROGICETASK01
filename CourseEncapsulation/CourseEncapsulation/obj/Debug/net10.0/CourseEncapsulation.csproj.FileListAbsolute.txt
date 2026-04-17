@@ -1,0 +1,14 @@
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\bin\Debug\net10.0\CourseEncapsulation.exe
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\bin\Debug\net10.0\CourseEncapsulation.deps.json
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\bin\Debug\net10.0\CourseEncapsulation.runtimeconfig.json
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\bin\Debug\net10.0\CourseEncapsulation.dll
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\bin\Debug\net10.0\CourseEncapsulation.pdb
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.AssemblyInfoInputs.cache
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.AssemblyInfo.cs
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.csproj.CoreCompileInputs.cache
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.dll
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\refint\CourseEncapsulation.dll
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.pdb
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\CourseEncapsulation.genruntimeconfig.cache
+C:\Users\abhay\source\repos\CourseEncapsulation\CourseEncapsulation\obj\Debug\net10.0\ref\CourseEncapsulation.dll
